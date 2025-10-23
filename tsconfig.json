@@ -1,0 +1,8 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./bulbazar-libs" },
+    { "path": "./bulbazar-server" },
+    { "path": "./bulbazar-frontend" }
+  ]
+}
