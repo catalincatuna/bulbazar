@@ -1,0 +1,22 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.OpenAIMessageType = void 0;
+var OpenAIMessageType;
+(function (OpenAIMessageType) {
+    OpenAIMessageType["SESSION_CREATED"] = "session.created";
+    OpenAIMessageType["SPEECH_STARTED"] = "input_audio_buffer.speech_started";
+    OpenAIMessageType["SPEECH_STOPPED"] = "input_audio_buffer.stopped";
+    OpenAIMessageType["AUDIO_BUFFER_APPEND"] = "input_audio_buffer.append";
+    OpenAIMessageType["AUDIO_DELTA"] = "response.audio.delta";
+    OpenAIMessageType["TRANSCRIPTION_DELTA"] = "conversation.item.input_audio_transcription.delta";
+    OpenAIMessageType["TRANSCRIPTION_DONE"] = "response.audio_transcript.done";
+    OpenAIMessageType["OUTPUT_ITEM_DONE"] = "response.output_item.done";
+    OpenAIMessageType["OUTPUT_AUDIO_BUFFER_STARTED"] = "output_audio_buffer.started";
+    OpenAIMessageType["OUTPUT_AUDIO_BUFFER_STOPPED"] = "output_audio_buffer.stopped";
+    OpenAIMessageType["DONE"] = "response.done";
+    OpenAIMessageType["RESPONSE_CREATE"] = "response.create";
+    OpenAIMessageType["TRUNCATION"] = "conversation.item.truncate";
+    OpenAIMessageType["AUDIO_TRANSCRIPTION_DONE"] = "conversation.item.input_audio_transcription.completed";
+    OpenAIMessageType["CONVERSATION_ITEM_CREATE"] = "conversation.item.create";
+    OpenAIMessageType["ERROR"] = "error";
+})(OpenAIMessageType || (exports.OpenAIMessageType = OpenAIMessageType = {}));

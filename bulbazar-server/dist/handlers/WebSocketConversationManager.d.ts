@@ -1,0 +1,30 @@
+import { WebSocket } from "ws";
+import { IProperty } from "../models/Property";
+import { ILiveSession } from "../models/entities/LiveSession";
+export declare class WebSocketConversationManager {
+    private callAdapter;
+    private monitors;
+    property?: IProperty;
+    liveSession?: ILiveSession;
+    private transcriptionBuffer;
+    private transcriptionSaveTimer?;
+    private readonly TRANSCRIPTION_SAVE_INTERVAL;
+    private readonly MAX_BUFFER_SIZE;
+    private callSid?;
+    constructor(voipSocket: WebSocket);
+    startCall(): void;
+    private getPropertyByPhone;
+    private handleCallEnded;
+    private decideCallAction;
+    redirect(toNumber?: string): Promise<void>;
+    private createAndSaveSessionInfo;
+    private onResponseDone;
+    private endCall;
+    private handleOpenAIToolFunction;
+    private scheduleTranscriptionSave;
+    private saveTranscriptionBuffer;
+    private addTranscriptionToBuffer;
+    private handleCallTermination;
+    destroy(): void;
+    private createOpenAISettingsFromProperty;
+}
