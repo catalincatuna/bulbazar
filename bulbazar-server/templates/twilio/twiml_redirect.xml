@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Response>
-  <Say>Redirectionare catre proprietar</Say>
-  <Dial timeout="30">
-    <Number>{{TO_NUMBER}}</Number>
-  </Dial>
-  <Say>Nu am reusit conectarea. Va rugam incercati mai tarziu.</Say>
-</Response>

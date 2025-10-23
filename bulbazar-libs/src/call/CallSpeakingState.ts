@@ -1,1 +1,0 @@
-export type SpeakingState = 'user_speaking' | 'assistant_speaking' | 'neither_speaking';
